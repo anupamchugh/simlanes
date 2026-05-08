@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "simlanes"
+version = "0.1.0"
+description = "Clean simulator lanes for multi-app Apple testing."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Anupam Chugh" }]
+keywords = ["ios", "simulator", "xcode", "simctl", "testing", "agents", "serve-sim"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: MacOS",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+simlanes = "simlanes:main"
+
+[project.urls]
+Homepage = "https://github.com/anupamchugh/simlanes"
+Issues = "https://github.com/anupamchugh/simlanes/issues"
+
+[tool.setuptools]
+py-modules = ["simlanes"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

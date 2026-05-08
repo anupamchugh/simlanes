@@ -1,0 +1,11 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+simlanes-report.json
+simlanes-report.md
+*.png
+*.jpg

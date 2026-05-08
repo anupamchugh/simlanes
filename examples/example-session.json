@@ -1,0 +1,17 @@
+{
+  "session": "apple-app-smoke",
+  "apps": [
+    {
+      "label": "Example iOS",
+      "platform": "iOS",
+      "lane": "example-ios",
+      "device": "00000000-0000-0000-0000-000000000000",
+      "appPath": "../build/Debug-iphonesimulator/Example.app",
+      "bundleId": "com.example.app",
+      "displayName": "Example",
+      "conflicts": [
+        "com.example.old"
+      ]
+    }
+  ]
+}
